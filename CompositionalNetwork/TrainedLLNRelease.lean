@@ -1,0 +1,4 @@
+module
+
+public import CompositionalNetwork.LLN.TrainedCompositionalLLN
+public import CompositionalNetwork.LLN.TrainedLLNAssumption

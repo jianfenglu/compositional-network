@@ -1,0 +1,6 @@
+import CompositionalNetwork.TrainedFunctionalCLTRelease
+
+#print axioms CompositionalNetwork.CLT.nativeTraining_lemma44
+#print axioms CompositionalNetwork.CLT.nativeTheorem45
+#print axioms CompositionalNetwork.CLT.nativeTheorem45_exists_models
+#print axioms CompositionalNetwork.CLT.nativeTheorem45_terminalConsequences

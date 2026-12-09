@@ -1,0 +1,5 @@
+import CompositionalNetwork.TrainedFunctionalCLTRelease
+
+#print axioms CompositionalNetwork.FiniteContinuumPathLawSolution.data_profiles_depth_time_moduli_on_support
+#print axioms CompositionalNetwork.FiniteContinuumPathLawSolution.depth_profile_estimates_on_support
+#print axioms CompositionalNetwork.CLT.nativeTrainedCLT_of_paperAssumptions
