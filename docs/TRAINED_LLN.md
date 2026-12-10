@@ -1,6 +1,6 @@
 # Trained compositional law of large numbers
 
-The proof is pinned to the [December 8, 2026 submission manuscript](../source/Compositional_Network.pdf). Import `CompositionalNetwork` for the checked statements.
+The proof is pinned to the [official arXiv v1 PDF](../source/Compositional_Network.pdf). Import `CompositionalNetwork` for the checked statements.
 
 | Manuscript | Lean result | Verified scope |
 | --- | --- | --- |

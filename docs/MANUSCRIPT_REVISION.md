@@ -1,8 +1,8 @@
 # Manuscript crosswalk
 
-The [submitted manuscript](../source/Compositional_Network.pdf) is the December 8, 2026 author copy by Ye Feng and Jianfeng Lu (79 pages, 684,397 bytes). Its page text, theorem statements, equation numbering, and pagination match the submission preview after omitting the temporary submission stamp. Verify the exact PDF with `sha256sum -c source/SHA256SUMS`.
+The [bundled PDF](../source/Compositional_Network.pdf) is the official [arXiv:2612.13817v1](https://arxiv.org/abs/2612.13817v1) PDF by Ye Feng and Jianfeng Lu (79 pages, 689,132 bytes). A page-by-page rendering comparison with the previously pinned author PDF found identical body content and pagination; the only visible difference is the arXiv stamp in the first-page margin. The crosswalk and Lean sources are unchanged. Verify the bundled PDF with `sha256sum -c source/SHA256SUMS`.
 
-| Location | Submission correspondence |
+| Location | arXiv v1 correspondence |
 | --- | --- |
 | §2.2 and Proposition 2.5 | The new display (12) is a linear-growth bound derived from Assumption 2.2(ii), not a new hypothesis. The coordinate characteristic equation is (13), its depth/label Lipschitz bound is (17), the support-point forward/adjoint depth bounds are (18)–(19), the path-law depth moment is (20), and the time estimates are (21)–(23). |
 | Appendix A.1 | The prescribed-profile estimate (88) and its fixed-point use (106) keep their labels. |

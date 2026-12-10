@@ -1,6 +1,6 @@
 # Lean formalization of trained compositional networks
 
-This project formalizes the main results of Ye Feng and Jianfeng Lu’s *Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks* in Lean 4. The [submitted manuscript (December 8, 2026)](source/Compositional_Network.pdf) is included alongside the matching Lean source. This is the authors’ manuscript, not an arXiv version of record.
+This project formalizes the main results of Ye Feng and Jianfeng Lu’s *Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks* in Lean 4. The [official arXiv v1 PDF](source/Compositional_Network.pdf) of [arXiv:2612.13817v1](https://arxiv.org/abs/2612.13817v1) is included alongside the matching Lean source.
 
 | Result | Lean entry point |
 | --- | --- |
@@ -36,7 +36,7 @@ import CompositionalNetwork.TrainedFunctionalCLTRelease
 
 ## Citation
 
-Please cite Ye Feng and Jianfeng Lu, *Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks*, submitted manuscript, December 8, 2026. To cite the formalization, include the specific repository release or commit you used.
+Please cite Ye Feng and Jianfeng Lu, *Law of Large Numbers and Central Limit Theorem for Trained Compositional Networks*, [arXiv:2612.13817v1](https://arxiv.org/abs/2612.13817v1), 2026. To cite the formalization, include the specific repository release or commit you used.
 
 ## Licensing
 

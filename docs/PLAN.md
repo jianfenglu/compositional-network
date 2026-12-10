@@ -1,6 +1,6 @@
 # Formalization plan
 
-The plan follows the [December 8, 2026 submission manuscript](../source/Compositional_Network.pdf), by Ye Feng and Jianfeng Lu (79 pages, SHA-256 `784424e8e89fd279a5666c833029cc5df1da48732d6c83efadfcd01fca5122aa`). Page numbers refer to this PDF. See the [revision crosswalk](MANUSCRIPT_REVISION.md).
+The plan follows the [official arXiv v1 PDF](../source/Compositional_Network.pdf), by Ye Feng and Jianfeng Lu (79 pages, SHA-256 `02ac3fae0d2d802c3b6338cf950c93e20b8d4c5a5edaac53b2d31f253d2f2da7`). Page numbers refer to this PDF. See the [revision crosswalk](MANUSCRIPT_REVISION.md).
 
 ## Finite training, continuum training, and the LLN
 

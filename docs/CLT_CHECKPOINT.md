@@ -1,6 +1,6 @@
 # Trained functional CLT: manuscript crosswalk
 
-This crosswalk refers to the [December 8, 2026 submission manuscript](../source/Compositional_Network.pdf), SHA-256 `784424e8e89fd279a5666c833029cc5df1da48732d6c83efadfcd01fca5122aa`. The public entry point is the ordinary import `CompositionalNetwork.TrainedFunctionalCLTRelease`. The declarations in the table are in `CompositionalNetwork.CLT` unless otherwise indicated.
+This crosswalk refers to the [official arXiv v1 PDF](../source/Compositional_Network.pdf), SHA-256 `02ac3fae0d2d802c3b6338cf950c93e20b8d4c5a5edaac53b2d31f253d2f2da7`. The public entry point is the ordinary import `CompositionalNetwork.TrainedFunctionalCLTRelease`. The declarations in the table are in `CompositionalNetwork.CLT` unless otherwise indicated.
 
 | Manuscript | Lean declarations | Scope |
 | --- | --- | --- |
